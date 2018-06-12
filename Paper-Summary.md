@@ -1,5 +1,6 @@
 # Welcome to the FM_transferLearning wiki!
 
-[Zisserman Paper 2017](http://openaccess.thecvf.com/content_ICCV_2017/papers/Doersch_Multi-Task_Self-Supervised_Visual_ICCV_2017_paper.pdf)</br>
+[Zisserman(DeepMind) Paper 2017: Multi-task Self-Supervised Visual Learning](http://openaccess.thecvf.com/content_ICCV_2017/papers/Doersch_Multi-Task_Self-Supervised_Visual_ICCV_2017_paper.pdf)</br>
 
 [Kaiming paper: Focal Loss for Dense Object Detectio](https://arxiv.org/pdf/1708.02002.pdf)</br>
+
