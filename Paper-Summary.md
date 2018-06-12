@@ -11,3 +11,10 @@
 [Multi-Task Learning Using Uncertainty to Weigh Losses
 for Scene Geometry and Semantics](https://arxiv.org/pdf/1705.07115.pdf)</br>
 
+
+http://papers.nips.cc/paper/5347-how-transferable-are-features-in-deep-neural-networks.pdf</br>
+https://arxiv.org/pdf/1310.1531.pdf</br>
+http://proceedings.mlr.press/v37/long15.pdf</br>
+https://arxiv.org/pdf/1409.7495.pdf</br>
+http://papers.nips.cc/paper/6110-unsupervised-domain-adaptation-with-residual-transfer-networks.pdf</br>
+
