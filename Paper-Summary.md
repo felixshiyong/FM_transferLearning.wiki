@@ -4,3 +4,4 @@
 
 [Kaiming paper: Focal Loss for Dense Object Detectio](https://arxiv.org/pdf/1708.02002.pdf)</br>
 
+[Multi Task learning overview: Blog](http://ruder.io/multi-task/)</br>
