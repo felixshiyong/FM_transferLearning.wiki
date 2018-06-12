@@ -2,4 +2,4 @@
 
 [Zisserman Paper 2017](http://openaccess.thecvf.com/content_ICCV_2017/papers/Doersch_Multi-Task_Self-Supervised_Visual_ICCV_2017_paper.pdf)</br>
 
-[Kaiming paper: https://arxiv.org/pdf/1708.02002.pdf](https://arxiv.org/pdf/1708.02002.pdf)</br>
+[Kaiming paper: Focal Loss for Dense Object Detectio](https://arxiv.org/pdf/1708.02002.pdf)</br>
